@@ -10,7 +10,15 @@ Universal robots. It can be downloaded from their [support site](https://www.uni
 ### Setting up the simulator on a Virtual machine
 Follow the instructions provided [here](https://www.universal-robots.com/download/?option=50692#section41570).
 
-Power on the virtual machine, and select the UR robot to use by clicking the desktop icon (either URSim UR5 or URSim UR10). 
+Power on the virtual machine, and select the UR robot to use by clicking the desktop icon (either URSim UR5 or URSim UR10). A new window similar to the following should pop up: 
+
+[[images/ur_sim_startup.png|width=512px]]
+
+Click the red bottom next to "Power off" and follow the instructions to initialize the robot. After the brakes 
+are released and the robot is in Normal mode, exit and change to Move tab for visualization. The window should
+now look similar to:
+
+[[images/ur_sim_move_tab.png|width=512px]]
 
 ### Connecting to the machine from libromocc
 An easy way to find the IP of the VM is to open the terminal (CTRL+ALT+T) and run ```ifconfig```. It is listed
